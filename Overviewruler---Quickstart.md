@@ -1,0 +1,55 @@
+Welcome to the overviewruler wiki!
+  
+Here is a quick introduction to the overview ruler feature. More detailled information will follow soon ...  
+  
+
+# OverviewRuler Feature Quickstart 
+
+
+Related to Feature Version: 0.9.0.x  
+Eclipse Version: 4.4.x / Luna  
+
+
+
+## Introduction
+
+
+This file contains some information to get you quickly started with the OverviewRuler Feature. It describes how to install and use the feature in your Eclipse IDE.  
+
+## Installation 
+
+### Prerequisites: 
+  
+
+This Feature is intended to extend the JavaEditor functionallity. Therefore you will just need an installation of Eclipse including the Java Development Tools (aka. JDT). 
+
+
+### Installing: 
+
+
+In order to install the latest release of the OverviewRuler feature follow these steps: 
+
++ Launch Eclipse if it isn't allready running 
++ go to the help menu 
++ select "Install new Software" and press Enter
++ Enter this URL and press enter when you are asked for the update site:  
+  https://nblix.github.io/luna/
++ Tab to the tree of features and open the <uncategorized> entry (thats due to the current distribution setup at github..)
++ press shift + Cursor right to expand the category 
++ arrow down to the QuickoverviewRuler Feature and press space to select it 
++ press Alt + N to press the next button 
++ in the resulting dialog review and confirm your choice, tab to the finish button and press Enter
++ you will get another dialog warning you, that you are installing unsigned jar files 
++ yes, they are currently not signed 
++ you can ignore that and press Enter at the OK button 
++ After successfull installation you will be asked if you want to restart Eclipse, Press Enter at the Yes button to restart 
+
+## Usage 
+
+To test your installation open a Java editor and press Ctrl + k. If everything was installed properly a little popup dialog will show up displaying the information of the right hand ruler as text. 
+Now you can select any entry from the tree and press enter to go directly to it in the editor. 
+
+The popup dialog is quite similar to the well known outline popup you can bring up by pressing Ctrl + o. 
+The OverviewRuler popup is made up of a tree that categorizes the found items of the current Java Editor by type. It will find any Errors, Warnings, Tasks (TODO and FIXME comments) and search results. Open the desired category by pressing shift + cursor right and arrow down to any element to read its line number, description and statement. Press enter to go to it in the Java editor. Now the matching text is selected in the editor. That means you can now also press F2 to read the additional information shown in a tooltip like quickfix suggestions or an error description etc. 
+
+If you get an empty tree this indicates you have currently no markers in the current editor. So thats not an error.  
